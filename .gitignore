@@ -1,0 +1,18 @@
+# Arquivos de backup do SIGEC — NÃO versionar.
+# Contêm dados pessoais de falecidos e familiares (LGPD).
+sigec-backup-*.json
+*.backup.json
+
+# Exportações de dados
+sigec-*.csv
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*~
